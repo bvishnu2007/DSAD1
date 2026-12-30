@@ -11,14 +11,13 @@ class Main {
                 if (sub.indexOf(ch) != -1) {
                     break;
                 }
-                sub = sub + ch;
+                sub=sub+ch;
                 int length = sub.length();
-                if (length > maxLength) {
+                if (length>maxLength) {
                     maxLength = length;
                 }
             }
         }
-
         System.out.println(maxLength);
     }
 }
